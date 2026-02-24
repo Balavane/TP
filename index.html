@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filRouge - Blog Passions Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+    <!-- Loader Premium -->
+    <div id="page-loader">
+        <div class="loader-content">
+            <h1 class="logo">fil<span>Rouge</span></h1>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+
+    <!-- Fond Mesh Organique -->
+    <div class="background-blobs">
+        <div class="mesh-layer mesh-1"></div>
+        <div class="mesh-layer mesh-2"></div>
+        <div class="mesh-layer mesh-3"></div>
+    </div>
+
+    <!-- Navigation Elite -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <h1 class="logo magnetic" id="admin-trigger">fil<span>Rouge</span></h1>
+
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="blog-search" placeholder="Recherche immersive...">
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" title="Thème">🌓</button>
+                <button id="logout-btn" class="btn-icon" title="Quitter Admin" style="display: none;">🚪</button>
+                <button id="open-modal-btn" class="btn-primary" style="display: none;">+ Publier</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero" style="margin-top: 4rem;">
+            <div class="hero-badge">Plateforme Elite</div>
+            <h2 style="font-size: 4rem; line-height: 1.1;">L'Art de <span>Partager</span></h2>
+
+            <div class="quotes-container" style="margin-top: 2rem;">
+                <div id="quotes-slider" class="quotes-slider">
+                    <!-- Citations JS -->
+                </div>
+            </div>
+        </header>
+
+        <div class="filter-bar-container">
+            <div id="category-filters" class="category-filters">
+                <button class="filter-btn active" data-category="all">Toutes les Passions</button>
+                <!-- Filtres JS -->
+            </div>
+        </div>
+
+        <section id="posts-grid" class="posts-grid"></section>
+    </main>
+
+    <!-- Modale Perfect -->
+    <div id="passion-modal" class="modal">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h2>Nouvelle Inspiration</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+
+            <form id="passion-form" class="elite-form">
+                <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div class="form-group" style="flex: 2;">
+                        <label>Titre de l'œuvre</label>
+                        <input type="text" id="title" placeholder="Ex: Ma passion..." required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Univers</label>
+                        <select id="category" required>
+                            <option value="Sport">⚽ Sport</option>
+                            <option value="Art">🎨 Art</option>
+                            <option value="Technologie">💻 Tech</option>
+                            <option value="Nature">🌿 Nature</option>
+                            <option value="Cuisine">🍳 Cuisine</option>
+                            <option value="Voyage">✈️ Voyage</option>
+                            <option value="Musique">🎵 Musique</option>
+                            <option value="Lecture">📚 Lecture</option>
+                            <option value="Cinéma">🎬 Cinéma</option>
+                            <option value="Photographie">📷 Photo</option>
+                            <option value="Jeux Vidéo">🎮 Gaming</option>
+                            <option value="Autre">✨ Autre</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Récit & Détails</label>
+                    <textarea id="content" rows="4" placeholder="Partagez votre histoire..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="file-label" id="drop-zone">
+                        <span>📸 Cliquez pour téléverser votre visuel</span>
+                        <input type="file" id="image-input" accept="image/*" hidden>
+                    </label>
+                    <div id="image-preview-container" style="display:none; margin-top:1rem;">
+                        <img id="image-preview" src=""
+                            style="width:100%; border-radius:15px; max-height:200px; object-fit:cover;">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit-elite" style="background: var(--primary);">Confirmer la
+                    Publication</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-section">
+                    <div class="footer-logo">fil<span>Rouge</span></div>
+                    <p class="footer-tagline">Une expérience immersive dédiée au partage de passions et à l'excellence
+                        numérique.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:cheruesperance6@gmail.com" class="footer-link">📧
+                                cheruesperance6@gmail.com</a></li>
+                        <li><span class="footer-link">📍 Goma, RDC</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Auteur</h4>
+                    <ul class="footer-links">
+                        <li><span class="footer-link">Nzigire CHERU Espérance</span></li>
+                        <li><span class="footer-link">Étudiante en L3 SIC</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 filRouge. </p>
+                <div class="footer-badge">Plateforme </div>
+                <p>Propulsé par l'Art de Partager</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
